@@ -1,0 +1,136 @@
+body {
+	margin: 0px;
+        margin-left: 150px;
+	padding: 0px;
+	background-image: url(images/bg.gif);
+	background-repeat: repeat-x;
+        width:960px;
+       }
+#content {
+	background-image: url(images/cbg.gif);
+	background-repeat: no-repeat;
+	height: 980px;
+	padding: 1px;
+        margin: 1px;
+}
+#head {
+	background-image: url(images/cbg.gif);
+	background-repeat: no-repeat;
+	height: 180px;
+	padding: 1px;
+        margin: 1px;
+}
+#navigation {
+	background-color: #c0c0c0;
+	background-repeat: no-repeat;
+	width:960px;
+        height: 30px;
+	padding: 1px;
+        margin: 10px;
+}
+#navigation a{
+        padding: 2px;
+        padding-left: 10px;
+        text-decoration:none;
+          
+        color:#ff0000;
+}
+#navigation a:hover{
+        
+          
+        color:#ffffff;
+}
+
+#left {
+	float: left;
+	width: 400px;
+        height: 680px;
+	padding: 2px;
+}
+#left table{
+        border: 1px;
+       
+          margin:10px;
+    padding:10px;
+}
+#left table tr
+
+{
+    text-align:center;
+    margin:10px;
+    padding:10px;
+}
+#left table td
+
+{
+    text-align:center;
+    margin:5px;
+    padding:5px;
+}
+
+#left a{
+        text-decoration:none;
+        text-align:center;  
+        color:#ff0000;
+}
+#left a:hover{
+        
+          
+       text-decoration:underline;
+}
+#left a:visited{
+        
+          
+        color:#ff00ff;
+}
+
+.denglu {
+        background-color:#c0c0c0;
+        height:30;
+        align:center;
+        margin-top:1px;
+}
+#right {
+	float: left;
+	width: 550px;
+        height: 680px;
+	padding: 1px;
+}
+#right table{
+        border: 1px;
+        cell-margin:2px;
+}
+
+#right table td
+
+{
+    text-align:center;
+}
+
+#right a{
+        text-decoration:none;
+        text-align:center;  
+        color:#000000;
+}
+#right a:hover{
+        
+          
+      text-decoration:underline;
+}
+#right a:visited{
+        
+          
+        color:#ff00ff;
+}
+
+
+#foot {
+	margin: 1px;
+	background-image: url(images/bg.gif);
+	background-repeat: repeat-x;
+        width:960px;
+        height:100px;
+        padding: 1px;
+	text-align: left;
+        background-color:#dddddd;
+}

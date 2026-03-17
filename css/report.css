@@ -1,0 +1,27 @@
+body {
+	margin: 0px;
+        margin-left: 150px;
+	padding: 0px;
+	background-image: url(images/bg.gif);
+	background-repeat: repeat-x;
+        width:960px;
+       }
+#mudi {
+        display: inline;
+}
+#yuanli {
+        display: inline;
+}
+#qicai {
+        display: inline;
+}
+#buzhou {
+        display: inline;
+}
+
+#jielun {
+        display: inline;
+}
+#xinde {
+        display: inline;
+}

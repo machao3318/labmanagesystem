@@ -1,0 +1,42 @@
+<!--#include file="conn.asp"-->
+<html>
+<head>
+<title>黏性土液限塑限联合测定求解</title>
+<script type="text/javascript" src="draw.js"></script>
+</head>
+<body>
+<div align=center>
+<table>
+<caption fontsize=32>塑限液限联合测定数据处理</caption>
+<form action="yesuxian.asp" method="post" name="yexian">
+<tr><td>试样一含水量：</td><td><input type="text" name="wv1"></td>
+<td>锥尖入土深度：</td><td><input type="text" name="dep1"></td></tr>
+<tr><td>试样二含水量：</td><td><input type="text" name="wv2"></td>
+<td>锥尖入土深度：</td><td><input type="text" name="dep2"></td></tr>
+<tr><td>试样三含水量：</td><td><input type="text" name="wv3"></td>
+<td>锥尖入土深度：</td><td><input type="text" name="dep3"></td></tr>
+<tr><td><input type="submit" value="提交"></td></tr>
+</form>
+</table>
+<input type=button value=绘制坐标系 onclick="drawcoordinate('canvas')"></br>
+<input type=button value=绘制曲线 onclick="javascript:draw('canvas')"></br>
+<input type="button" value="计算液限"><label>显示液限值</label></br>
+<input type="button" value="计算液性指数"><label>显示液性指数</label></br>
+</div>
+<div di="status">
+<table border="2" align=center>
+<caption>黏性土的状态</caption>
+<tr><td>液性指数</td><td>Il小于0</td><td>大于0小于0.25</td><td>大于0.25小于0.75</td><td>大于0.75小于1.0</td><td>大于1.0</td></tr>
+<tr><td>物理状态</td><td>坚硬</td><td>硬塑</td><td>可塑</td><td>软塑</td><td>流塑</td></tr>
+</table>
+</div>
+
+<div align=center><input type="button" value="土的所属类别"><label>显示液限值</label></br>
+<input type=button value=插入图片 onclick="drawimage('canvas')"><input type=button value=保存图片 onclick="saveimage('canvas')"></br>
+ <img id="chatu"></div>
+<div align=center>
+<input type=button value=绘图 onclick="drawcoordinate('canvas')"></br>
+<canvas id="canvas" width="600" height="600">浏览器不支持canvas</canvas>
+</div>
+</body>
+</html>
